@@ -1,0 +1,108 @@
+.card1{
+    height:200px;
+    background-color: white;
+    width:250px;
+    margin-top:50px;
+    display: inline-block;
+    margin-left:50px;
+    border-radius:5px;
+  }
+  .card1:hover{
+    box-shadow: 0 0 10px 5px white;
+  }
+ .card2{
+    height:200px;
+    background-color: white;
+    width:250px;
+    margin-top:50px;
+    display:inline-block;
+    margin-left:50px;
+     border-radius:5px;}
+   
+    .card2:hover{
+    box-shadow: 0 0 10px 5px white;
+  }
+  
+.card3{
+    height:200px;
+    background-color: white;
+    width:250px;
+    margin-top:50px;
+    display:inline-block;
+    margin-left:50px;
+    border-radius:5px;
+
+  }
+  .card3:hover{
+    box-shadow: 0 0 10px 5px white;
+  }
+  
+  
+  .card4{
+    height:200px;
+    background-color: white;
+    width:250px;
+    margin-top:50px;
+    display:inline-block;
+    margin-left:50px;
+    border-radius:5px;
+
+  }
+  .card4:hover{
+    box-shadow: 0 0 10px 5px white;
+  }
+  
+  
+  .card5{
+    height:200px;
+    background-color: white;
+    width:250px;
+    margin-top:50px;
+    display:inline-block;
+    margin-left:50px;
+    border-radius:5px;
+
+  }
+  .card5:hover{
+    box-shadow: 0 0 10px 5px white;
+  }
+  
+.card6{
+    height:200px;
+    background-color: white;
+    width:250px;
+    margin-top:50px;
+    display:inline-block;
+    margin-left:50px;
+    border-radius:5px;
+
+  }
+  .card6:hover{
+    box-shadow: 0 0 10px 5px white;
+  }
+  .image1,
+  .image2,
+  .image3,
+  .image4,
+  .image5,
+  .image6
+  {
+    height:100px;
+    margin-left:70px;
+  }
+  
+
+  .lng1,
+  .lng2,
+  .lng3,
+  .lng4,
+  .lng5,
+  .lng6
+  {
+    color:black;
+    font-family: arial;
+    font-size: 30px;
+    font-weight: bold;
+    margin-left:70px;
+
+  }

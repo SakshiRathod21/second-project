@@ -1,0 +1,36 @@
+.name{
+  color:white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.password{
+  color:white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+
+
+.email{
+color:white;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.confirmation{
+  color:white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+.button{
+  background-color: #00004d;;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color:white;
+  border-color:white ;
+
+}
+.div1{
+  margin-left:350px;
+  margin-top:100px;
+}
+.text{
+  color:white;
+  font-family: Arial, Helvetica, sans-serif;
+}
